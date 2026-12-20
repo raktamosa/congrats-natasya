@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Empat Bulan, Tumbuh</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="moon"></div>
+<div class="veil" id="veil"></div>
+
+<section class="page" id="awal">
+  <h1 id="judul"></h1>
+  <p class="sub" id="sub"></p>
+  <svg class="scene" id="sc" viewBox="0 0 300 360" aria-hidden="true">
+    <defs><linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d6de"/><stop offset="1" stop-color="#eeb6c6"/></linearGradient></defs>
+    <ellipse cx="150" cy="340" rx="130" ry="20" fill="#cfe0ee"/><ellipse cx="150" cy="336" rx="92" ry="12" fill="#dbe9e0"/>
+    <g class="plant">
+      <path class="stem" d="M150 336 C147 290 158 240 150 150" fill="none" stroke="#9dbfa9" stroke-width="5" stroke-linecap="round"/>
+      <g transform="translate(149,292) scale(-1,1)"><g class="lf" style="--d:1.2s"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g></g>
+      <text class="lb" x="88" y="296" text-anchor="end" style="--d:1.7s">Bulan 1</text>
+      <g transform="translate(153,250)"><g class="lf" style="--d:2.6s"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g></g>
+      <text class="lb" x="214" y="254" style="--d:3.1s">Bulan 2</text>
+      <g transform="translate(153,212) scale(-1,1)"><g class="lf" style="--d:4s"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g></g>
+      <text class="lb" x="92" y="216" text-anchor="end" style="--d:4.5s">Bulan 3</text>
+      <g transform="translate(152,176)"><g class="lf" style="--d:5.2s"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g></g>
+      <text class="lb" x="213" y="180" style="--d:5.7s">Bulan 4</text>
+      <g transform="translate(150,140)">
+        <g><ellipse class="pt" style="--d:6.2s" cx="0" cy="-20" rx="10" ry="20"/></g>
+        <g transform="rotate(72)"><ellipse class="pt" style="--d:6.35s" cx="0" cy="-20" rx="10" ry="20"/></g>
+        <g transform="rotate(144)"><ellipse class="pt" style="--d:6.5s" cx="0" cy="-20" rx="10" ry="20"/></g>
+        <g transform="rotate(216)"><ellipse class="pt" style="--d:6.65s" cx="0" cy="-20" rx="10" ry="20"/></g>
+        <g transform="rotate(288)"><ellipse class="pt" style="--d:6.8s" cx="0" cy="-20" rx="10" ry="20"/></g>
+        <circle class="ct" style="--d:6s" r="9" fill="#f3dca8"/>
+      </g>
+    </g>
+  </svg>
+  <div class="hid" id="nx"><button class="btn" id="lanjut">Lihat bunganya</button></div>
+</section>
+
+<section class="page" id="mekar">
+  <svg id="fl" viewBox="0 0 260 320">
+    <defs><linearGradient id="gq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d6de"/><stop offset="1" stop-color="#eeb6c6"/></linearGradient></defs>
+    <ellipse cx="130" cy="308" rx="105" ry="13" fill="#cfe0ee"/>
+    <g class="head">
+      <path d="M130 112 C127 190 136 255 130 306" fill="none" stroke="#9dbfa9" stroke-width="6" stroke-linecap="round"/>
+      <g transform="translate(132,236)"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g>
+      <g transform="translate(130,266) scale(-1,1)"><path d="M0 0 C16 -20 44 -18 56 0 C44 16 16 18 0 0Z" fill="#a9c9b4"/></g>
+      <g transform="translate(130,112)" id="petals"></g>
+      <circle cx="130" cy="112" r="16" fill="#f3dca8"/><circle cx="125" cy="108" r="2" fill="#e4c47e"/><circle cx="134" cy="115" r="2" fill="#e4c47e"/><circle cx="131" cy="106" r="1.5" fill="#e4c47e"/>
+    </g>
+  </svg>
+  <div class="cw"><div class="card" id="card"></div></div>
+</section>
+
+<div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wt"><div class="wcard"><div class="wf" aria-hidden="true">🌻</div><h2 id="wt"></h2><p>Ada sesuatu kecil yang aku siapkan untuk merayakan empat bulan perjuanganmu.</p><button class="btn" id="mulai" type="button">Mulai</button></div></div>
+
+<button class="kaset" id="kaset" type="button" aria-label="Buka pemutar musik"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g id="sf"></g></svg></button>
+<div class="menu" id="menu" role="dialog" aria-label="Pemutar musik"><p>The Most Beautiful Thing</p><button class="pp" id="pp" type="button">Putar</button><label class="vol"><span aria-hidden="true">♪</span><input type="range" id="vol" min="0" max="100" value="60" aria-label="Volume"></label></div>
+
+<script src="script.js"></script>
+</body>
+</html>
