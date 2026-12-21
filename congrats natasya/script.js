@@ -1,4 +1,4 @@
-const NAMA="Natasya", DARI="Bara", HARI=120;
+const NAMA="Natasya", DARI="Raden", HARI=120;
 const LAGU="music/the most beautiful thing.mp3";
 const MSG=[
  "Kamu yang ga pernah nyerah walau capek.",
